@@ -1,5 +1,6 @@
 modLoader="javafml" #mandatory
-loaderVersion="[31,)" 
+loaderVersion="[32,)"
+license="MIT"
 issueTrackerURL="https://github.com/kreezxil/better-with-minecolonies/issues" #optional
 [[mods]] #mandatory
 modId="betterwithminecolonies" #mandatory
@@ -24,12 +25,12 @@ Adds in ways to get flowers so you don't have to go bonemeal crazy, also you can
 [[dependencies.betterwithminecolonies]] #optional
     modId="forge" #mandatory
     mandatory=true #mandatory
-    versionRange="[31,)" #mandatory
+    versionRange="[32,)" #mandatory
     ordering="NONE"
     side="BOTH"
 [[dependencies.betterwithminecolonies]]
     modId="minecraft"
     mandatory=true
-    versionRange="[1.15.2]"
+    versionRange="[1.16.1]"
     ordering="NONE"
     side="BOTH"
