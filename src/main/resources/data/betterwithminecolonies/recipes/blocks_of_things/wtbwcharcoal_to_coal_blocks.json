@@ -1,17 +1,30 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "pattern": [
-    "sss",
-    "sss",
-    "sss"
-  ],
-  "key": {
-    "s": {
-      "item": "wtbw_core:charcoal_block"
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "modid": "wtbw_core",
+          "type": "forge:mod_loaded"
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "sss",
+          "sss",
+          "sss"
+        ],
+        "key": {
+          "s": {
+            "item": "wtbw_core:charcoal_block"
+          }
+        },
+        "result": {
+          "item": "minecraft:coal_block",
+          "count": 3
+        }
+      }
     }
-  },
-  "result": {
-    "item": "minecraft:coal_block",
-    "count": 3
-  }
+  ]
 }

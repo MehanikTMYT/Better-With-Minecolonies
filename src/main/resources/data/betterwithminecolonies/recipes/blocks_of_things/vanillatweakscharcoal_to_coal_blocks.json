@@ -1,17 +1,30 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "pattern": [
-    "sss",
-    "sss",
-    "sss"
-  ],
-  "key": {
-    "s": {
-      "item": "vanillatweaks:charcoalblock"
+  "type": "forge:conditional",
+  "recipes": [
+    {
+      "conditions": [
+        {
+          "modid": "vanillatweaks",
+          "type": "forge:mod_loaded"
+        }
+      ],
+      "recipe": {
+        "type": "minecraft:crafting_shaped",
+        "pattern": [
+          "sss",
+          "sss",
+          "sss"
+        ],
+        "key": {
+          "s": {
+            "item": "vanillatweaks:charcoalblock"
+          }
+        },
+        "result": {
+          "item": "minecraft:coal_block",
+          "count": 3
+        }
+      }
     }
-  },
-  "result": {
-    "item": "minecraft:coal_block",
-    "count": 3
-  }
+  ]
 }
