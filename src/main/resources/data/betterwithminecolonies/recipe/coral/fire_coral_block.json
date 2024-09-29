@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "xx",
+    "xx"
+  ],
+  "key": {
+    "x": [
+      {
+        "item": "minecraft:fire_coral_fan"
+      },
+      {
+        "item": "minecraft:fire_coral"
+      }
+    ]
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:fire_coral_block"
+  }
+}

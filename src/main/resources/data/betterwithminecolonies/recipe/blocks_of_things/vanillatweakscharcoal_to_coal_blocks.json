@@ -1,0 +1,23 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "vanillatweaks:charcoalblock"
+    }
+  ],
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "sss",
+    "sss",
+    "sss"
+  ],
+  "key": {
+    "s": {
+      "item": "vanillatweaks:charcoalblock"
+    }
+  },
+  "result": {
+    "id": "minecraft:coal_block",
+    "count": 3
+  }
+}
