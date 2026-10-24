@@ -37,6 +37,28 @@ to Minecraft 26.1.2 / NeoForge 26.1.2.81+ / Java 25.
   distinct registry ids betterwithminecolonies:...->white_wool).
 - `convert_recipes.py` kept at repo root as a provenance/auditing tool.
 
+## QA performed (2026-10-24)
+1. `gradlew build` on NL (Linux, OpenJDK 25.0.4.1): BUILD SUCCESSFUL;
+   `build/libs/betterwithminecolonies-26.1.2-1.12.13-port1.jar`.
+2. `gradlew build` on Windows 11 dev PC (Temurin 25.0.4.1): BUILD SUCCESSFUL — cross-platform reproducible.
+3. Dev dedicated server locally (`gradlew runServer`, Nogui, Java 25):
+   - mod resolved and loaded: `Better With Minecolonies (betterwithminecolonies)`;
+   - entry class logged `recipe pack loaded (data-driven mod)`;
+   - `RecipeManager: Loaded 1587 recipes` — vanilla + this pack, with
+     **zero** `Syntax error in recipe` / parse / duplicate-recipe errors, so all 78
+     JSON recipes + 6 conditional recipes parsed successfully;
+   - `Done (6.447s)` clean boot, no related WARN/ERROR;
+   - only vanilla-noise warnings (command ambiguity, first-boot server.properties).
+4. Jar audit: 99 entries, 78 recipe JSONs, unpacked mods.toml correct.
+5. Toolchain note: ModDevGradle `downloadAssets` run insists on Java 21 for the
+   asset index — local QA machine needed Temurin 21 installed (foojay.io was
+   unreachable from the PC; NL uses its system JDK).
+
+## Verification still requiring an interactive game client (Claude)
+- Recipe-book/crafter UX: MineColonies crafters seeing the new recipes;
+- no visual regressions (pure data mod — no renders registered);
+- integration balance check vs Colonial Recipes pack (kept separate on purpose).
+
 ## Verification notes for integrators
 - No entry of the mod references `minecolonies:` namespace — zero code/API coupling
   with MineColonies, so integration risk is data-level only (recipe ids/collisions).
