@@ -6,12 +6,8 @@
     "xxx"
   ],
   "key": {
-    "x": {
-      "item": "minecraft:wheat_seeds"
-    },
-    "#": {
-      "item": "minecraft:dirt"
-    }
+    "x": "minecraft:wheat_seeds",
+    "#": "minecraft:dirt"
   },
   "result": {
     "id": "minecraft:grass_block",

@@ -1,9 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "minecraft:fire_coral_block"
-    }
+    "minecraft:fire_coral_block"
   ],
   "result": {
     "id": "minecraft:red_dye",

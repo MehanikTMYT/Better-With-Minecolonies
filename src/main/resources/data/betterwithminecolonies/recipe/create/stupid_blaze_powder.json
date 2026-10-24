@@ -6,12 +6,8 @@
     "sss"
   ],
   "key": {
-    "s": {
-      "item": "minecraft:wheat_seeds"
-    },
-    "b": {
-      "item": "minecraft:lava_bucket"
-    }
+    "s": "minecraft:wheat_seeds",
+    "b": "minecraft:lava_bucket"
   },
   "result": {
     "id": "minecraft:blaze_powder",

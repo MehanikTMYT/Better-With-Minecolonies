@@ -6,12 +6,8 @@
   ],
   "key": {
     "x": [
-      {
-        "item": "minecraft:horn_coral_fan"
-      },
-      {
-        "item": "minecraft:horn_coral"
-      }
+      "minecraft:horn_coral_fan",
+      "minecraft:horn_coral"
     ]
   },
   "result": {

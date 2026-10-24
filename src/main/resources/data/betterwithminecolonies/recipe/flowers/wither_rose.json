@@ -1,12 +1,8 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "minecraft:white_tulip"
-    },
-    {
-      "item": "minecraft:white_tulip"
-    }
+    "minecraft:white_tulip",
+    "minecraft:white_tulip"
   ],
   "result": {
     "id": "minecraft:wither_rose",

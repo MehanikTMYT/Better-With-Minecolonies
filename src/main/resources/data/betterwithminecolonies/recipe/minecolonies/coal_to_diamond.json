@@ -6,9 +6,7 @@
     "xxx"
   ],
   "key": {
-    "x": {
-      "item": "minecraft:coal_block"
-    }
+    "x": "minecraft:coal_block"
   },
   "result": {
     "id": "minecraft:diamond",

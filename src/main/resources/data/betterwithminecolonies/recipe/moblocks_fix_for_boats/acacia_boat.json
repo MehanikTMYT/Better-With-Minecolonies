@@ -5,9 +5,7 @@
     "xxx"
   ],
   "key": {
-    "x": {
-      "item": "minecraft:acacia_slab"
-    }
+    "x": "minecraft:acacia_slab"
   },
   "result": {
     "id": "minecraft:acacia_boat",

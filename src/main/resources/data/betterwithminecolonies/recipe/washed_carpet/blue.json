@@ -6,12 +6,8 @@
     "xxx"
   ],
   "key": {
-    "x": {
-      "item": "minecraft:blue_carpet"
-    },
-    "#": {
-      "item": "minecraft:water_bucket"
-    }
+    "x": "minecraft:blue_carpet",
+    "#": "minecraft:water_bucket"
   },
   "result": {
     "id": "minecraft:white_carpet",

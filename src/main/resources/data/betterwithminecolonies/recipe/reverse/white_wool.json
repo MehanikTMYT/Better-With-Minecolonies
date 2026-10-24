@@ -6,9 +6,7 @@
     "x"
   ],
   "key": {
-    "x": {
-      "item": "minecraft:white_carpet"
-    }
+    "x": "minecraft:white_carpet"
   },
   "result": {
     "id": "minecraft:white_wool",

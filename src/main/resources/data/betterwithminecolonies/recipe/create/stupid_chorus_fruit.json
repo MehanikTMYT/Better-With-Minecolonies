@@ -6,15 +6,9 @@
     "dsd"
   ],
   "key": {
-    "d": {
-      "item": "minecraft:diamond"
-    },
-    "s": {
-      "item": "minecraft:wheat_seeds"
-    },
-    "p": {
-      "item": "minecraft:purple_dye"
-    }
+    "d": "minecraft:diamond",
+    "s": "minecraft:wheat_seeds",
+    "p": "minecraft:purple_dye"
   },
   "result": {
     "id": "minecraft:chorus_fruit",

@@ -1,21 +1,11 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "minecraft:white_wool"
-    },
-    {
-      "item": "minecraft:white_wool"
-    },
-    {
-      "item": "minecraft:white_wool"
-    },
-    {
-      "item": "minecraft:white_wool"
-    },
-    {
-      "item": "minecraft:flint"
-    }
+    "minecraft:white_wool",
+    "minecraft:white_wool",
+    "minecraft:white_wool",
+    "minecraft:white_wool",
+    "minecraft:flint"
   ],
   "result": {
     "id": "minecraft:string",

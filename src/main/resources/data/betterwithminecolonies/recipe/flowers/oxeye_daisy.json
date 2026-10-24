@@ -1,12 +1,8 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "minecraft:orange_tulip"
-    },
-    {
-      "item": "minecraft:orange_tulip"
-    }
+    "minecraft:orange_tulip",
+    "minecraft:orange_tulip"
   ],
   "result": {
     "id": "minecraft:oxeye_daisy",

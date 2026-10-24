@@ -1,12 +1,8 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "minecraft:lilac"
-    },
-    {
-      "item": "minecraft:lilac"
-    }
+    "minecraft:lilac",
+    "minecraft:lilac"
   ],
   "result": {
     "id": "minecraft:lily_of_the_valley",

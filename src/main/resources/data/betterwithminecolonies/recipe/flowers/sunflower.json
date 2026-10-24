@@ -1,12 +1,8 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "minecraft:rose_bush"
-    },
-    {
-      "item": "minecraft:rose_bush"
-    }
+    "minecraft:rose_bush",
+    "minecraft:rose_bush"
   ],
   "result": {
     "id": "minecraft:sunflower",

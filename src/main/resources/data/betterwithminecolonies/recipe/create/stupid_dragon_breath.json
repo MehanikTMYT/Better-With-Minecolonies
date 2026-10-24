@@ -6,12 +6,8 @@
     "ggg"
   ],
   "key": {
-    "g": {
-      "item": "minecraft:glass_bottle"
-    },
-    "b": {
-      "item": "minecraft:lava_bucket"
-    }
+    "g": "minecraft:glass_bottle",
+    "b": "minecraft:lava_bucket"
   },
   "result": {
     "id": "minecraft:dragon_breath",

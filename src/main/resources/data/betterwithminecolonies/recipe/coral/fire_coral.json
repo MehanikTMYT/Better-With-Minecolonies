@@ -6,15 +6,9 @@
     " c "
   ],
   "key": {
-    "s": {
-      "item": "minecraft:wheat_seeds"
-    },
-    "b": {
-      "item": "minecraft:red_dye"
-    },
-    "c": {
-      "item": "minecraft:dead_fire_coral_block"
-    }
+    "s": "minecraft:wheat_seeds",
+    "b": "minecraft:red_dye",
+    "c": "minecraft:dead_fire_coral_block"
   },
   "result": {
     "id": "minecraft:fire_coral"

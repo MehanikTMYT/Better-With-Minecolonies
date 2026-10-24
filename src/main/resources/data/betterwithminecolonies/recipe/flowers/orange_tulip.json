@@ -1,12 +1,8 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "minecraft:lily_of_the_valley"
-    },
-    {
-      "item": "minecraft:lily_of_the_valley"
-    }
+    "minecraft:lily_of_the_valley",
+    "minecraft:lily_of_the_valley"
   ],
   "result": {
     "id": "minecraft:orange_tulip",

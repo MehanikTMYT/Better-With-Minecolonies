@@ -1,36 +1,36 @@
-modLoader="javafml" #mandatory
+# neoforge.mods.toml for Better With Minecolonies (Minecraft 26.1.2 port)
+modLoader="javafml"
 loaderVersion="[4,)"
 license="MIT"
-issueTrackerURL="https://github.com/kreezxil/better-with-minecolonies/issues" #optional
-[[mods]] #mandatory
-modId="betterwithminecolonies" #mandatory
-version="${file.jarVersion}" #mandatory
-displayName="Better With Minecolonies" #mandatory
-displayURL="https://www.curseforge.com/minecraft/mc-mods/better-with-minecolonies" #optional
-credits="Kreezxil" #optional
-authors="Donate to my projects at https://patreon.com/kreezxil" #optional
+issueTrackerURL="https://gitlab.com/kreezxil/Better-With-Minecolonies/issues"
+
+[[mods]]
+modId="betterwithminecolonies"
+version="${file.jarVersion}"
+displayName="Better With Minecolonies"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/better-with-minecolonies"
+credits="Kreezxil"
+authors="kreezxil"
 description='''
-A mod that fixes a bunch of recipes to make 1.20 more enjoyable especially when
-
-used with Minecolonies.
-
-
+A mod that adds a lot of compatibility recipes that fixes issues with schematics
+in the early game for Minecolonies.
 
 Note: Minecolonies is not a requirement to benefit!
 
-
-
-Adds in ways to get flowers so you don't have to go bonemeal crazy, also you can get grass and path blocks, and dyes from coral.
+Adds in ways to get flowers so you don't have to go bonemeal crazy, also you can
+get grass and path blocks, and dyes from coral.
 '''
+
 [[dependencies.betterwithminecolonies]]
     modId="minecraft"
     type="required"
-    versionRange="[1.21,1.22)"
+    versionRange="[26.1.2,26.2)"
     ordering="NONE"
     side="BOTH"
+
 [[dependencies.betterwithminecolonies]]
     modId="neoforge"
     type="required"
-    versionRange="[21.1.1,)"
+    versionRange="[26.1.2.81,)"
     ordering="NONE"
     side="BOTH"

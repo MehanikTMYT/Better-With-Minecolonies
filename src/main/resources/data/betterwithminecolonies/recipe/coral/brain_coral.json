@@ -6,15 +6,9 @@
     " c "
   ],
   "key": {
-    "s": {
-      "item": "minecraft:wheat_seeds"
-    },
-    "b": {
-      "item": "minecraft:pink_dye"
-    },
-    "c": {
-      "item": "minecraft:dead_brain_coral_block"
-    }
+    "s": "minecraft:wheat_seeds",
+    "b": "minecraft:pink_dye",
+    "c": "minecraft:dead_brain_coral_block"
   },
   "result": {
     "id": "minecraft:brain_coral"

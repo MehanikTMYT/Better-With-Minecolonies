@@ -5,9 +5,7 @@
     "xxx"
   ],
   "key": {
-    "x": {
-      "item": "minecraft:jungle_slab"
-    }
+    "x": "minecraft:jungle_slab"
   },
   "result": {
     "id": "minecraft:jungle_boat",

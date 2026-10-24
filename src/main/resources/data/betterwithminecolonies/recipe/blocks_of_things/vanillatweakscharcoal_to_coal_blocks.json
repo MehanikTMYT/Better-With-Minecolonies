@@ -1,8 +1,8 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:item_exists",
-      "item": "vanillatweaks:charcoalblock"
+      "type": "neoforge:registered",
+      "value": "vanillatweaks:charcoalblock"
     }
   ],
   "type": "minecraft:crafting_shaped",
@@ -12,9 +12,7 @@
     "sss"
   ],
   "key": {
-    "s": {
-      "item": "vanillatweaks:charcoalblock"
-    }
+    "s": "vanillatweaks:charcoalblock"
   },
   "result": {
     "id": "minecraft:coal_block",

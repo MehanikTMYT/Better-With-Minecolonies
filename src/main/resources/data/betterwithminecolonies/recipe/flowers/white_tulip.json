@@ -1,12 +1,8 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "minecraft:sunflower"
-    },
-    {
-      "item": "minecraft:sunflower"
-    }
+    "minecraft:sunflower",
+    "minecraft:sunflower"
   ],
   "result": {
     "id": "minecraft:white_tulip",

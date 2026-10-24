@@ -1,12 +1,8 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "minecraft:cornflower"
-    },
-    {
-      "item": "minecraft:cornflower"
-    }
+    "minecraft:cornflower",
+    "minecraft:cornflower"
   ],
   "result": {
     "id": "minecraft:dandelion",

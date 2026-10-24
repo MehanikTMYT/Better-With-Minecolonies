@@ -1,9 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "minecraft:horn_coral_block"
-    }
+    "minecraft:horn_coral_block"
   ],
   "result": {
     "id": "minecraft:yellow_dye",

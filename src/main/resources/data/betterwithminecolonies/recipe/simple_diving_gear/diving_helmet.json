@@ -1,8 +1,8 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:item_exists",
-      "item": "simpledivegear:divehelmet"
+      "type": "neoforge:registered",
+      "value": "simpledivegear:divehelmet"
     }
   ],
   "type": "minecraft:crafting_shaped",
@@ -12,12 +12,8 @@
     "xxx"
   ],
   "key": {
-    "x": {
-      "item": "minecraft:obsidian"
-    },
-    "#": {
-      "item": "minecraft:glass_pane"
-    }
+    "x": "minecraft:obsidian",
+    "#": "minecraft:glass_pane"
   },
   "result": {
     "id": "simpledivegear:divehelmet"

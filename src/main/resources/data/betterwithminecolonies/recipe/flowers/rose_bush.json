@@ -1,12 +1,8 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "minecraft:red_tulip"
-    },
-    {
-      "item": "minecraft:red_tulip"
-    }
+    "minecraft:red_tulip",
+    "minecraft:red_tulip"
   ],
   "result": {
     "id": "minecraft:rose_bush",
