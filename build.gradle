@@ -104,3 +104,10 @@ publishing {
         }
     }
 }
+
+// Supply the version used by FML jarVersion metadata.
+tasks.named("jar", Jar) {
+    manifest {
+        attributes("Implementation-Version": project.version)
+    }
+}

@@ -64,3 +64,8 @@ to Minecraft 26.1.2 / NeoForge 26.1.2.81+ / Java 25.
   with MineColonies, so integration risk is data-level only (recipe ids/collisions).
 - Check in game: no duplicate-recipe warnings for `reverse/white_*`, and that
   MineColonies crafters see the new vanilla recipes where intended (in-game UX check).
+
+
+## Codex small fixes — 2026-10-25
+
+Manifest fix: Implementation-Version now uses project.version so the existing file.jarVersion metadata resolves correctly. Gradle build passed and build/libs JAR manifest reports 1.12.13-port1. This rebuild is a new local artifact; previously exported canonical files were not overwritten.
